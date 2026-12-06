@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,051 · **Forks**: 342 · **Open issues**: 60 · **Contributors**: 35
+- **Stars**: 1,051 · **Forks**: 343 · **Open issues**: 60 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 13 · **Closed issues**: 28 · **Open issues**: 32 · **Commits**: 351
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 16 · **Closed issues**: 28 · **Open issues**: 32 · **Commits**: 351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-10 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last720d | 2024-12-15 | 0 | 0 | 0 | 3 | 0 | 19 |
+| 30d | 2026-11-06 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 0 | 0 | 3 | 0 | 0 | 2 |
+| last720d | 2024-12-16 | 0 | 0 | 3 | 3 | 0 | 19 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for liblinear lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:57:16Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:07:42Z._
