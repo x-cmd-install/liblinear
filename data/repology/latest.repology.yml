@@ -1,3 +1,22 @@
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: liblinear
+  binnames:
+    - liblinear-dev
+    - liblinear4
+    - liblinear-tools
+    - python3-liblinear
+  visiblename: liblinear
+  version: 2.3.0
+  origversion: 2.3.0+dfsg-5
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - ckk@debian.org
+    - ctse.tsai@gmail.com
+    - mwhudson@debian.org
+  categories:
+    - libs
 - repo: yacp
   srcname: liblinear
   binnames:
@@ -11,6 +30,25 @@
   summary: Library for Large Linear Classification
   categories:
     - Math
+- repo: parrot
+  subrepo: parrot/main
+  srcname: liblinear
+  binnames:
+    - liblinear-dev
+    - liblinear4
+    - liblinear-tools
+    - python3-liblinear
+  visiblename: liblinear
+  version: 2.3.0
+  origversion: 2.3.0+dfsg-5
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - ckk@debian.org
+    - ctse.tsai@gmail.com
+    - mwhudson@debian.org
+  categories:
+    - libs
 - repo: aur
   srcname: liblinear
   binname: liblinear
@@ -254,26 +292,6 @@
   visiblename: liblinear
   version: "1.94"
   origversion: 1.94-1.el7
-  status: outdated
-  summary: Library for Large Linear Classification
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: liblinear
-  binnames:
-    - liblinear
-    - liblinear-cli
-    - liblinear-devel
-    - liblinear-doc
-    - python3-liblinear
-    - liblinear-debuginfo
-    - liblinear-debugsource
-  visiblename: liblinear
-  version: "1.94"
-  origversion: 1.94-35.fc39
   status: outdated
   summary: Library for Large Linear Classification
   licenses:
@@ -600,6 +618,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: liblinear
+  visiblename: liblinear
+  version: "2.47"
+  origversion: null
+  status: outdated
+  summary: Library for large linear classification
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-3-Clause
 - repo: nix_unstable
   srcname: liblinear
   visiblename: liblinear
@@ -641,44 +670,6 @@
     - System/Libraries
 - repo: pardus_21
   subrepo: main
-  srcname: liblinear
-  binnames:
-    - liblinear-dev
-    - liblinear4
-    - liblinear-tools
-    - python3-liblinear
-  visiblename: liblinear
-  version: 2.3.0
-  origversion: 2.3.0+dfsg-5
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - ckk@debian.org
-    - ctse.tsai@gmail.com
-    - mwhudson@debian.org
-  categories:
-    - libs
-- repo: parrot
-  subrepo: parrot/main
-  srcname: liblinear
-  binnames:
-    - liblinear-dev
-    - liblinear4
-    - liblinear-tools
-    - python3-liblinear
-  visiblename: liblinear
-  version: 2.3.0
-  origversion: 2.3.0+dfsg-5
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - ckk@debian.org
-    - ctse.tsai@gmail.com
-    - mwhudson@debian.org
-  categories:
-    - libs
-- repo: parrot
-  subrepo: parrot-updates/main
   srcname: liblinear
   binnames:
     - liblinear-dev
