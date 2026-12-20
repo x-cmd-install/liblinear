@@ -52,27 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 0 | 0 | 3 | 3 | 0 | 19 |
-
-## Distribution status
-
-Reported by **69** distros on [repology.org](https://repology.org/project/liblinear). **13** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.3.0` | ⚠️ outdated |
-| Debian 14 | `2.3.0` | ⚠️ outdated |
-| Debian 13 | `2.3.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.3.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.3.0` | ⚠️ outdated |
-| Homebrew | `2.50` | ✅ latest |
-| Fedora rawhide | `1.94` | ⚠️ outdated |
-| Nix unstable | `2.47` | ⚠️ outdated |
+| 30d | 2026-11-20 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 0 | 0 | 3 | 3 | 0 | 19 |
 
 ## Improve this data
 
@@ -83,4 +68,4 @@ Install metadata for liblinear lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:36Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:38:59Z._
