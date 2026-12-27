@@ -1,54 +1,23 @@
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: nix_stable_24_11
   srcname: liblinear
-  binnames:
-    - liblinear-dev
-    - liblinear4
-    - liblinear-tools
-    - python3-liblinear
   visiblename: liblinear
-  version: 2.3.0
-  origversion: 2.3.0+dfsg-5
+  version: "2.47"
+  origversion: null
   status: outdated
+  summary: Library for large linear classification
   maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - ckk@debian.org
-    - ctse.tsai@gmail.com
-    - mwhudson@debian.org
-  categories:
-    - libs
-- repo: yacp
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-3-Clause
+- repo: npackd_stable
   srcname: liblinear
-  binnames:
-    - liblinear
-    - liblinear6
-    - liblinear-devel
-  visiblename: liblinear
+  binname: liblinear
+  visiblename: LIBLINEAR
   version: "2.50"
   origversion: null
   status: newest
-  summary: Library for Large Linear Classification
   categories:
-    - Math
-- repo: parrot
-  subrepo: parrot/main
-  srcname: liblinear
-  binnames:
-    - liblinear-dev
-    - liblinear4
-    - liblinear-tools
-    - python3-liblinear
-  visiblename: liblinear
-  version: 2.3.0
-  origversion: 2.3.0+dfsg-5
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - ckk@debian.org
-    - ctse.tsai@gmail.com
-    - mwhudson@debian.org
-  categories:
-    - libs
+    - Development
 - repo: aur
   srcname: liblinear
   binname: liblinear
@@ -574,17 +543,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
-- repo: nix_stable_24_11
-  srcname: liblinear
-  visiblename: liblinear
-  version: "2.47"
-  origversion: null
-  status: outdated
-  summary: Library for large linear classification
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - BSD-3-Clause
 - repo: nix_stable_25_05
   srcname: liblinear
   visiblename: liblinear
@@ -640,15 +598,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
-- repo: npackd_stable
-  srcname: liblinear
-  binname: liblinear
-  visiblename: LIBLINEAR
-  version: "2.50"
-  origversion: null
-  status: newest
-  categories:
-    - Development
 - repo: openmamba
   subrepo: base
   srcname: liblinear
@@ -670,6 +619,44 @@
     - System/Libraries
 - repo: pardus_21
   subrepo: main
+  srcname: liblinear
+  binnames:
+    - liblinear-dev
+    - liblinear4
+    - liblinear-tools
+    - python3-liblinear
+  visiblename: liblinear
+  version: 2.3.0
+  origversion: 2.3.0+dfsg-5
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - ckk@debian.org
+    - ctse.tsai@gmail.com
+    - mwhudson@debian.org
+  categories:
+    - libs
+- repo: parrot
+  subrepo: parrot/main
+  srcname: liblinear
+  binnames:
+    - liblinear-dev
+    - liblinear4
+    - liblinear-tools
+    - python3-liblinear
+  visiblename: liblinear
+  version: 2.3.0
+  origversion: 2.3.0+dfsg-5
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - ckk@debian.org
+    - ctse.tsai@gmail.com
+    - mwhudson@debian.org
+  categories:
+    - libs
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: liblinear
   binnames:
     - liblinear-dev
@@ -1052,6 +1039,54 @@
     - mwhudson@debian.org
   categories:
     - universe/libs
+- repo: vaur
+  srcname: liblinear
+  binname: liblinear
+  visiblename: liblinear
+  version: "2.50"
+  origversion: 2.50-2
+  status: newest
+  summary: A Library for Large Linear Classification
+  maintainers:
+    - agony4001@aur
+  licenses:
+    - BSD-3-Clause
+- repo: vaur
+  srcname: liblinear
+  binname: python-liblinear
+  visiblename: python-liblinear
+  version: "2.50"
+  origversion: 2.50-2
+  status: newest
+  summary: Python bindings for liblinear
+  maintainers:
+    - agony4001@aur
+  licenses:
+    - BSD-3-Clause
+- repo: vaur
+  srcname: liblinear-git
+  binname: liblinear-git
+  visiblename: liblinear-git
+  version: "2.43"
+  origversion: 2.43-1
+  status: rolling
+  summary: A Library for Large Linear Classification
+  maintainers:
+    - m3thodic@aur
+  licenses:
+    - BSD
+- repo: vaur
+  srcname: liblinear-git
+  binname: python-liblinear-git
+  visiblename: python-liblinear-git
+  version: "2.43"
+  origversion: 2.43-1
+  status: rolling
+  summary: Python bindings for liblinear
+  maintainers:
+    - m3thodic@aur
+  licenses:
+    - BSD
 - repo: vcpkg
   srcname: liblinear
   visiblename: liblinear
@@ -1059,3 +1094,16 @@
   origversion: null
   status: incorrect
   summary: A Library for Large Linear Classification
+- repo: yacp
+  srcname: liblinear
+  binnames:
+    - liblinear
+    - liblinear6
+    - liblinear-devel
+  visiblename: liblinear
+  version: "2.50"
+  origversion: null
+  status: newest
+  summary: Library for Large Linear Classification
+  categories:
+    - Math
