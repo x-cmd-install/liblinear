@@ -42,22 +42,37 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,048 · **Forks**: 343 · **Open issues**: 60 · **Contributors**: 35
+- **Stars**: 1,048 · **Forks**: 344 · **Open issues**: 60 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 16 · **Closed issues**: 28 · **Open issues**: 32 · **Commits**: 351
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 17 · **Closed issues**: 28 · **Open issues**: 32 · **Commits**: 351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 0 | 0 | 3 | 3 | 0 | 15 |
+| 30d | 2026-11-27 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 0 | 0 | 4 | 2 | 0 | 14 |
+
+## Distribution status
+
+Reported by **73** distros on [repology.org](https://repology.org/project/liblinear). **15** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.3.0` | ⚠️ outdated |
+| Debian 14 | `2.3.0` | ⚠️ outdated |
+| Debian 13 | `2.3.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.3.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.3.0` | ⚠️ outdated |
+| Homebrew | `2.50` | ✅ latest |
+| Fedora rawhide | `1.94` | ⚠️ outdated |
+| Nix unstable | `2.47` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +83,4 @@ Install metadata for liblinear lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:57:04Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:27:53Z._
